@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Kashta-Kala</string>
+    <string name="welcome_to_kashta_kala">Welcome to Kashta-Kala</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="full_name">Full Name</string>
+    <string name="join_kashta_kala">Join Kashta-Kala</string>
+    <string name="catalog">Catalog</string>
+    <string name="estimator">Estimator</string>
+    <string name="quotations">Quotations</string>
+    <string name="ai_chat">AI Chat</string>
+    <string name="material_estimator">Material Estimator</string>
+    <string name="calculate">Calculate</string>
+</resources>
